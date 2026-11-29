@@ -1709,6 +1709,7 @@ vless://c30f6d7a-fcec-489c-9a60-3c872bff991c@c1.greewebservices.ir:443?security=
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.46.113:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN534392
 ss://turboo-server@web.turbooserver.net.tr:8443?security=&encryption=none&host=dynu.com&headerType=http&type=tcp#AutoAiVPN955601
 vless://7d96f544-c496-41cf-dd61-337f0aff062a@104.16.204.233:80?type=ws&host=kr1.175852.xyz&path=/abcde#AutoAiVPN698458
+ss://41f4cb15-5a3f-3934-89fe-b4177146adf4@335db083c281.fuhuovps.xyz:443?security=tls&type=http&path=%2F7d57742543bc7cbed340aff765890f06&host=65f7ddeds274.fuhuovps.xyz&packetEncoding=xudp&alpn=h2%2Chttp%2F1.1&sni=65f7ddeds274.fuhuovps.xyz&fp=ios&encryption=none#AutoAiVPN4789503
 vmess://eyJ2IjoiMiIsImFkZCI6IjE3My4yNDUuNTkuOCIsInBvcnQiOiI0NDMiLCJpZCI6IjEwNTJmMjRlLTdiMDktNDVlYi1iMGM1LWQ4NThlYjEyNDE5MiIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwiaG9zdCI6Ijc3aDJxdWlldC1kcmVhbS01YzM0LmZvcmF0YXk3NDEud29ya2Vycy5kZXYiLCJwYXRoIjoiXC9nbHdlaWRmLmNmZFwvbGlua3dzIiwidGxzIjoidGxzIiwic25pIjoiNzdoMnF1aWV0LWRyZWFtLTVjMzQuZm9yYXRheTc0MS53b3JrZXJzLmRldiIsImFscG4iOiJodHRwXC8xLjEiLCJmcCI6ImNocm9tZSIsInBzIjoiQXV0b0FpVlBONjk4NDUzIn0=
 vless://2afe3271-8dd4-435c-a699-1150077b14e8@185.146.173.58:8880?path=%2F%3Fed%3D2048%2Ftelegram%40v2ray_alpha%2Fvless&security=none&encryption=none&host=4545.Need10sPeeD.iR.&type=httpupgrade#AutoAiVPN4789269
 ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.28.83:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN534370
@@ -8312,6 +8313,7 @@ ss://cd07ae0d-f31d-4209-a0a4-d9d9cfcca1ad@167.82.64.64:443?pcs=CD6E838B9BFE31CAB
 vless://711c018e-2692-4aa8-93f3-544d83fcd16c@152.53.236.22:443?encryption=none&security=reality&flow=xtls-rprx-vision&type=tcp&sni=www.cloudflare.com&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&sid=7a76f3c4b9dd#AutoAiVPN2277889
 ss://7cd6adff-8849-4fad-b3b3-857721c81477@49.13.74.174:8080?type=ws&path=/@VPNLime&host=fast.com&security=none#AutoAiVPN955663
 vless://32bc68da-f36a-475b-88a4-a29ee4fe1b53@188.95.52.123:2095?encryption=none&security=reality&flow=xtls-rprx-vision&type=tcp&sni=www.apple.com&fp=chrome&pbk=OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI&sid=3869d49a9a79e06a#AutoAiVPN2157224
+ss://30e52776-55ac-3cb4-8d36-e2910f07e2c3@5c264184c99.fuhuovps.xyz:443?encryption=none&type=http&fp=ios&host=f0c5bfd6s394.fuhuovps.xyz&path=f00757d3fec0e7aca102e554fb32f21e&security=tls&sni=f0c5bfd6s394.fuhuovps.xyz&alpn=h2%2Chttp%2F1.1#AutoAiVPN4789502
 ss://4a6013ef-36ed-4db7-9fde-f9a4f3171acf@31.15.16.154:13423?security=&encryption=none&headerType=none&type=tcp#AutoAiVPN955552
 vless://36cf792c-f07d-4500-97ea-a395e5178deb@ru3.radiolumens.uk:8444?mode=gun&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&type=grpc&serviceName=beru-uk&allowInsecure=0&sni=ru3.radiolumens.uk#AutoAiVPN2007617
 vless://2e80121c-31b2-423e-914f-f2a365aedfa1@217.60.30.51:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=o6eT_tu59qsEdh0M1ZHIKGmqhwfOJn26504U_1F0xQM&security=reality&sid=def7804cfaccddd9&sni=detwo.growmart.site&type=tcp#AutoAiVPN4788846
@@ -9094,6 +9096,7 @@ vless://16f3d526-8cf8-4af5-a86f-b023c5b52085@3eebf4b1.plp1.h1cloud.net:443?type=
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.126:443?security=tls&type=tcp&sni=resources.findconnectwithemployersandbuildprofessionalnetwork.com#AutoAiVPN2920944
 vless://7051be15-386d-4bb2-a35a-fd6085befc43@uga.skratchy.fun:8443?security=reality&encryption=none&pbk=NHhxrPoUGT0Wijle1ODvqOqGLMfetU7Px4K1S9FL-hE&fp=firefox&spx=%2F&type=grpc&serviceName=grpc&sni=uga.skratchy.fun&sid=5b2e7a14c0d9f832#AutoAiVPN2460645
 vless://d86bb8e6-ba84-96a9-1346-5af07bb85e79@104.167.198.141:9010?path=/system-health-monitoring-portal-a7e32f91&security=none&encryption=mlkem768x25519plus.native.0rtt.cQRUHo0p5mmP3i6Q9li2sGOm9LGKXmd_tzl6XdTrVQ4&type=ws#AutoAiVPN2157764
+vless://23ddca24-1666-4787-a9cd-fc546854325c@usa3.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=chrome&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=nobitex.ir&sid=e8f4426268c05621#AutoAiVPN4789495
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.170:443#AutoAiVPN267906
 vless://823186e2-3578-4983-855f-4cbc0ca2ef8e@46.224.159.52:47405?security=&encryption=none&headerType=none&type=tcp#AutoAiVPN1257857
 ss://7b102311-43fd-4e8f-877e-8090623c101d@198.41.208.53:2083?encryption=none&fp=chrome&host=vp27.cc.cd&path=%2F&security=tls&sni=vp27.cc.cd&type=ws#AutoAiVPN752
