@@ -3858,6 +3858,7 @@ ss://XpnTeam-25@199.232.78.160:443?path=%2F&security=tls&alpn=http%2F1.1&encrypt
 ss://0b32d187-fbea-476d-a8f8-ae2a024631eb@172.66.40.165:443?encryption=none&security=tls&sni=xxx.66500-280b-471c-b2b8-d68b7f9960009.workers.dev&alpn=h3%2Ch2&fp=chrome&type=ws&host=xxx.66500-280b-471c-b2b8-d68b7f9960009.workers.dev&path=%2F%3Fed%3D2048#AutoAiVPN955763
 ss://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.34.23:443?allowInsecure=1&encryption=none&host=t1s1.rittbo.kdns.fr&path=%2F&security=tls&sni=t1s1.rittbo.kdns.fr&type=ws#AutoAiVPN789
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@pishdad.org:8080?path=/&security=none&encryption=none&host=tr-cd.sublink-vip2.com&type=ws#AutoAiVPN2157779
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDOFpKN1I0cF9ISEozMmNzdDdpbFQtMFppMkYyMmhBYw==@static.28.210.29.2.clients.your-server.de:25565#AutoAiVPN4790237
 ss://eeb6823c-b926-4ea2-866a-5542edd26e59@104.21.47.19:443?path=%2F&security=tls&encryption=none&insecure=0&host=t1s1.rittbo.kdns.fr&fp=chrome&type=ws&allowInsecure=0&sni=t1s1.rittbo.kdns.fr#AutoAiVPN58674
 ss://01a21e01-6098-4c3b-a6fd-1a04d64d0c7f@84.32.186.112:443?security=reality&encryption=none&pbk=naFxXMoZGp3dHSEMiupvt7FsYtnxONkSN90c2JLWl38&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api37.betust.net&sid=974acf45#AutoAiVPN955616
 ss://30e52776-55ac-3cb4-8d36-e2910f07e2c3@s5015.sspcccdn.xyz:443?encryption=none&type=tcp&headerType=&fp=firefox&host=4f9a973cs5014.wagahaha.xyz&path=&flow=xtls-rprx-vision&security=tls&sni=u695098u4f9a973cs5014.wagahaha.xyz&serviceName=&mode=&alpn=h2%2Chttp%2F1.1#AutoAiVPN4789571
@@ -4966,6 +4967,7 @@ ss://95d0e214-eab0-4701-93ed-fea4f1b56062@88.216.70.128:443?security=reality&enc
 vless://7bedf632-b4c2-4e90-9d8b-f42ee7145534@104.21.27.33:443?security=tls&sni=mitsuri.raidenshogun.cloudns.org&type=ws&host=mitsuri.raidenshogun.cloudns.org&path=%2F%3Fed%3D2560&fp=random&alpn=http%2F1.1#AutoAiVPN534423
 ss://1bbcd15c-aa70-4a09-9266-56951742c401@d0f7fax.ch4.h1clayd.click:443?type=xhttp&security=reality&path=/17c81cca30e1&mode=auto&sni=d0f7fax.ch4.h1clayd.click&fp=chrome&pbk=xei6NUuES9dJDfhU05zlUOnxFjbXANV6iKtxObEC7iA&sid=bc633b43a002e06a&spx=/&encryption=none#AutoAiVPN2157921
 ss://a35017af-d228-44bd-885c-e5951ce09df6@104.24.196.20:80?security=none&sni=dl6.heykakenakhshanemvaberanakhshanemkhadijeomanigakobraoaminfatema.com&type=ws#AutoAiVPN583222
+ss://a6142d9d-3f9f-47b7-b7e9-1245dd6a15d6@88.216.74.37:443?sni=yw0ein72.dendi.top&flow=xtls-rprx-vision&fp=firefox&security=tls#AutoAiVPN4790241
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.10.194:80?type=ws&host=us3.rtacg.com&path=%2F#AutoAiVPN583210
 vless://5c32201a-6c0e-451b-8f0a-24b4bd40df59@5.230.219.105:443?encryption=none&type=tcp&security=reality&headerType=none&sni=files.porsche.com&fp=chrome&pbk=kBTMVLCNE0jjwuJF6H5-65l5Pe0QToS0Hg-9Tmaa7Sk&sid=1a2b3c4d&flow=xtls-rprx-vision#AutoAiVPN2157146
 ss://dac5b2de-7df9-4d38-ba41-f98ceb19bd75@172.67.68.79:443?security=tls&sni=sandWorm.PaGES.DEv&type=ws&host=sANDWOrm.pAGEs.DeV&path=/07n1q4ys4Pwba7qM&fp=chrome&alpn=h2,http/1.1#AutoAiVPN583192
