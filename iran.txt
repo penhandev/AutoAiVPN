@@ -181,6 +181,7 @@ ss://a13df940-020c-465f-bc89-ee5279b5cd6a@63.141.128.169:443?security=tls&sni=zd
 ss://88360a6d-0fd7-49ef-ad06-6397fc7a80e5@172.64.155.209:8443?path=%2F&security=tls&alpn=h2%2Chttp%2F1.1%2Ch3&encryption=none&insecure=0&host=pn.lox30shop.ir&fp=chrome&type=ws&allowInsecure=0&sni=pn.lox30shop.ir#AutoAiVPN678
 vless://213426db-afb7-48d1-ae51-5093317212df@172.64.152.23:2087?security=tls&type=ws&headerType=&path=/&host=iopl90nn.bingnet.online&sni=iopl90nn.bingnet.online&fp=chrome&note=@FreeOnlineVPN#AutoAiVPN1258352
 vless://96a1b724-68d2-4f4d-ab25-38ecd83577bc@45.131.6.176:8443?encryption=none&security=tls&sni=QtRkJtLt27.pRiMeXaD.OrG&alpn=h3%2Ch2&fp=chrome&type=ws&host=QtRkJtLt27.pRiMeXaD.OrG&path=%2F#AutoAiVPN1108211
+ss://4db5388a-02df-4db8-9be1-15b9a146f05e@14.102.229.229:2087?security=tls&sni=homa.mattservers.ir&type=ws&host=homa.mattservers.ir&fp=chrome&alpn=h2#AutoAiVPN656347
 ss://2cd6ed0f-636e-4e6c-9449-5a263d7a0fa5@185.176.26.102:443?security=tls&sni=cfed.tgzdyz2.top&type=ws&path=tg%40zdyz2#AutoAiVPN543563
 vless://d8236ded-76cc-4998-97d9-ef59956081dc@81.12.92.210:10496?encryption=mlkem768x25519plus.native.0rtt.5lEOExPE1BiltI-cWF-IDXKcdKTx2ubESFt5Pst6gVc&security=reality&sni=stg-am-images.shop.samsung.com&fp=chrome&pbk=trYm-SF9MEgy2sPy-krcZpM2aO_XzZUIt2t3p9DHkWQ&sid=9a0b33&spx=/5d0dc619b818e0d&type=tcp&headerType=none#AutoAiVPN2310419
 vless://1a8fc4e7-9c26-41df-85b7-814e6392ff69@45.81.58.30:443?security=tls&sni=PQNIMsrV2rayJGiioii92129TxTulSawMINngMahdiUk.PQmin.lat&type=grpc#AutoAiVPN583181
@@ -418,7 +419,6 @@ vless://abd56c8f-21df-4727-8280-751749b9a27b@hostca2.shop-goldserver.shop:443?mo
 ss://a13df940-020c-465f-bc89-ee5279b5cd6a@103.169.142.181:443?security=tls&sni=jpb.ylks01.eu.org&type=ws&path=%2F#AutoAiVPN656377
 ss://48198295-b7ba-4b5c-8d85-085d55a6c869@103.169.142.136:443?security=tls&sni=xin667.ylks.link&type=ws&path=%2Fblue#AutoAiVPN599288
 vless://48198295-b7ba-4b5c-8d85-085d55a6c869@103.169.142.136:443?security=tls&sni=xin667.ylks.link&type=ws&path=%2Fblue#AutoAiVPN599284
-ss://4db5388a-02df-4db8-9be1-15b9a146f05e@14.102.229.229:2087?security=tls&sni=homa.mattservers.ir&type=ws&host=homa.mattservers.ir&fp=chrome&alpn=h2#AutoAiVPN656347
 ss://cd5c135b-a23d-4db2-be28-113d65dcf01c@dc0041t.plp1.h1cloud.org:443?security=reality&encryption=none&pbk=M9_yhP-T2Yep51jsUUReWM2uAS_72K2zNNoUcikCZ0s&headerType=none&fp=chrome&spx=/&type=tcp&sni=dc0041t.plp1.h1cloud.org&sid=06929238803d177b#AutoAiVPN6545667
 ss://749b1c56-e658-4bf5-94bd-5c3286a4aed1@riverside.elvano.website:443?encryption=none&type=xhttp&security=tls&sni=riverside.elvano.website&fp=chrome&alpn=h2,http/1.1&path=/api/de1/sync&host=riverside.elvano.website&mode=auto#AutoAiVPN5840368
 ss://749b1c56-e658-4bf5-94bd-5c3286a4aed1@woodgrain.filnex.baby:443?&security=tls&fp=firefox&alpn=http%2F1.1&sni=larchbank.elvano.website&type=ws&headerType=none&host=woodgrain.filnex.baby&path=%2Fapi%2Fde2%2Fstream#AutoAiVPN5840279
@@ -491,6 +491,7 @@ ss://a13df940-020c-465f-bc89-ee5279b5cd6a@69.84.182.32:443?security=tls&sni=yk.y
 vless://95c2ba1e-a330-4e6b-bd81-bf9c0f647b2f@132.243.163.154:443?encryption=none&fp=chrome&pbk=hFee7zTreqlv_wccK_8zxN5v23hj9u-DshByvGf-KAA&security=reality&sid=23732d14a527990d&sni=345739t.de15.h1clayd.click&type=tcp#AutoAiVPN3739350
 ss://083399de-c587-47b3-aa4b-7ae55e40d68f@193.151.134.39:1000?security=&encryption=none&headerType=none&type=tcp#AutoAiVPN1411153
 vless://083399de-c587-47b3-aa4b-7ae55e40d68f@193.151.134.39:1000?security=&encryption=none&headerType=none&type=tcp#AutoAiVPN1410961
+ss://a13df940-020c-465f-bc89-ee5279b5cd6a@217.163.76.73:443?security=tls&sni=jpd.ylks01.eu.org&type=ws&path=%2Fblue#AutoAiVPN656348
 ss://08e681c9-ab6f-4f72-8d44-c8148bca48fd@subgift6.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.haTzxQwRpfnCKsaIUQGSQEAWm9XGJhf5oNA4L_J3TTw&flow=xtls-rprx-vision&security=tls&sni=subgift6.gcorecdn.com&type=ws&host=subgift6.gcorecdn.com&path=/t.me-SubGift#AutoAiVPN6545694
 vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&security=reality&sid=1b430b2d&sni=www.cloudflare.com&type=tcp#AutoAiVPN6544807
 vless://d4068567-8d83-4611-8aaa-e48b91c71de1@de.storevpn.shop:22452?security=reality&encryption=none&pbk=rv0ikVw4F0sDiSOkXuM7yxBx0aRZbZXwR1zTC7js-Hs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=afe2fadccfee4514#AutoAiVPN6414416
@@ -552,7 +553,6 @@ vless://a13df940-020c-465f-bc89-ee5279b5cd6a@160.123.255.213:443?security=tls&sn
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRam9ZUU1lVnBqb3ZDNzh3NWIxWHhfMm16SjctWTlZWQ@trrespetesalpaya.rjwarehousing.ir:9093#AutoAiVPN564163
 ss://afad9ce7-e454-4051-a08a-7e6ddcbf645e@ir.rokoi.ir:8456?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=s1.rokoi.ir&fp=chrome&pbk=ocgh26Ko-2nvlF-8PzA7T0hvH6l2zbqoygpJj6bf804&sid=337fb0078065ad72&spx=/#AutoAiVPN3063171
 vless://12f66a69-8805-4ef1-80b0-9ff0040033f2@www.parspack.com:8880?path=%2FSHHPROXY%3Fed%3D2048&security=none&encryption=none&host=SHHproxy.com.digitalcity7.com.&type=httpupgrade#AutoAiVPN172225
-ss://a13df940-020c-465f-bc89-ee5279b5cd6a@217.163.76.73:443?security=tls&sni=jpd.ylks01.eu.org&type=ws&path=%2Fblue#AutoAiVPN656348
 vless://08e681c9-ab6f-4f72-8d44-c8148bca48fd@subgift6.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.haTzxQwRpfnCKsaIUQGSQEAWm9XGJhf5oNA4L_J3TTw&flow=xtls-rprx-vision&security=tls&sni=subgift6.gcorecdn.com&type=ws&host=subgift6.gcorecdn.com&path=/t.me-SubGift#AutoAiVPN6544701
 vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@173.245.49.157:443?encryption=none&security=tls&sni=rubifen.adaspoloandco.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=rubifen.adaspoloandco.com&path=/GOrbEh#AutoAiVPN1107035
 ss://b11716c2-6d11-4752-b2bf-ac240b0136e4@duke.abrdns.com:8443?encryption=none&security=reality&sni=snapp.ir&fp=chrome&pbk=5wTeknadiZ3XFJA2bAe1ee5pkx-KL_3Wh8dZRzkonUQ&sid=278eba2e20817876&type=tcp&headerType=none#AutoAiVPN2612540
@@ -1018,6 +1018,8 @@ vless://7812d96c-fbd5-4689-a480-e359dde49b7b@www.speedtest.net:443?encryption=no
 vless://c854ace9-1dc7-4fc4-b87b-6b00db3cc4ed@185.146.173.237:443?security=tls&sni=fifth.pinocchio1.ir&type=grpc&fp=chrome&alpn=http/1.1#AutoAiVPN656397
 vmess://eyJ2IjoiMiIsInBzIjoiQXV0b0FpVlBONTk5Mjg3IiwiYWRkIjoiMTA0LjE5LjQ1LjQ3IiwicG9ydCI6IjIwODYiLCJ0eXBlIjoibm9uZSIsImlkIjoiZTllM2NjMTMtZGI0OC00Y2MxLThjMjQtNzYyNjQzOWE1MzM5IiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6ImdpdGh1Yi5jb21cL0FsdmluOTk5OSIsImhvc3QiOiJpcDIuMTQ1NzIzMC54eXoiLCJ0bHMiOiIifQ==
 vless://95de071f-747c-dc07-36ac-5c0854a9e50e@172.67.148.26:80?security=none&type=ws&path=%2Fsync&host=restless-boat-ebf2.moha102030.workers.dev&packetEncoding=xudp#AutoAiVPN332235
+trojan://humanity@104.16.174.121:443?host=www.ignitelimit.com&path=%2Fassignment&sni=www.ignitelimit.com&type=ws#AutoAiVPN905
+ss://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson12.schoolpizorbz.xyz:443?flow=xtls-rprx-vision&fp=ios&pbk=pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg&security=reality&sid=ae3cdc4eca7374a8&sni=lesson12.schoolpizorbz.xyz&type=tcp#AutoAiVPN6547050
 ss://7e544a9d-7667-413b-bbb0-b3bb1aac6d77@45.130.125.207:443?encryption=none&security=tls&sni=shegeftihaaa.net&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=shegeftihaaa.net&path=%2Frsedgws#AutoAiVPN546
 vless://dd53235d-06c2-4120-9278-b93ddc969d0d@173.245.59.84:80?security=none&type=ws&path=%2Fsecure-vpn%2F&host=ppp.19bot.ir#AutoAiVPN328103
 ss://bc6e7cf0-9526-4fea-b2e3-5bcf992c565e@blog.webex.com:443?path=%2Fmy-kc&security=tls&encryption=none&host=blog.webex.com.yxls.eu.cc&fp=chrome&type=ws&sni=blog.webex.com.yxls.eu.cc#AutoAiVPN540
@@ -1447,6 +1449,7 @@ ss://86c50e3a-5b87-49dd-bd20-03c7f2735e40@104.17.134.117:2095?security=none&type
 ss://be758107-304a-4d0a-bf79-e4a393de69d8@185.146.173.37:80?security=none&type=ws&host=12.v.v.v-_-_-v2ray-_-_-v.v.v.c.www.speedtest.net.ov.zula.ir.cloudflare.com.pinocchio1.ir.&path=/#AutoAiVPN656356
 ss://a039c938-0792-424a-8a8a-d0508c7fcab1@104.18.1.1:8443?path=%2F&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&insecure=0&host=sweet-art-a13d.5ejrdnfcv.workers.dev&fp=ios&type=ws&allowInsecure=0&sni=sweet-art-a13d.5ejrdnfcv.workers.dev#AutoAiVPN332238
 trojan://humanity@104.16.174.71:443?host=www.ignitelimit.com&path=%2Fassignment&sni=www.ignitelimit.com&type=ws#AutoAiVPN906
+ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.16.202.201:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656350
 vless://72d1797c-cef8-410a-b8fd-db9104dc3cb0@172.64.32.75:443?encryption=none&fp=chrome&host=amooaliii.net&path=%2Fjdhfyws&security=tls&sni=amooaliii.net&type=ws#AutoAiVPN355
 vless://dd53235d-06c2-4120-9278-b93ddc969d0d@104.17.90.38:80?security=none&type=ws&path=%2Fsecure-vpn%2F&host=ppp.19bot.ir#AutoAiVPN328105
 vless://dd53235d-06c2-4120-9278-b93ddc969d0d@198.41.217.64:80?security=none&type=ws&path=%2Fsecure-vpn%2F&host=ppp.19bot.ir#AutoAiVPN328101
@@ -1679,6 +1682,8 @@ ss://9443badf-414f-4b12-b19a-7cc2c7431163@162.159.236.61:8443?encryption=none&fp
 ss://9443badf-414f-4b12-b19a-7cc2c7431163@104.19.248.199:8443?path=/man&security=tls&encryption=none&insecure=0&host=moz.ar-marz.fun&fp=chrome&type=ws&allowInsecure=0&sni=moz.ar-marz.fun#AutoAiVPN2760298
 ss://ed99da8f-69ec-4b1a-a632-c8e70bb386b9@190.93.244.96:2083?security=tls&sni=Z1.Zemestanil.IR&type=ws&host=Z1.Zemestanil.IR&fp=chrome&alpn=h2,http/1.1#AutoAiVPN656357
 ss://cfb6d9ad-7a14-4061-b159-8902fd73bb52@185.146.173.200:2095?security=none&type=ws&host=DigiV2ray---_-_---DIGIq.radioTehran.org.#AutoAiVPN656355
+vless://f66b45a5-43b8-4601-ae98-5960aa07ca97@185.146.173.68:80?security=none&type=ws&host=1.www.speedtest.net.zula.ir.zemestanil.ir&path=%2FPROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM%3Fed%3D2048#AutoAiVPN331573
+ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.113.219:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN599278
 ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@198.41.209.246:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN599253
 vless://7612dd26-d0ce-4fe0-be7c-d093bb8645da@213.241.198.20:443?encryption=none&fp=chrome&host=cf11.evan00.dpdns.org&path=Telegram%F0%9F%87%A8%F0%9F%87%B3+%40WangCai2fp%3Dchrome&security=tls&sni=cf11.evan00.dpdns.org&type=ws#AutoAiVPN354
 vless://89b3cbba-e6ac-485a-9481-976a0415eab9@172.67.152.213:2096?security=tls&sni=bPBG.168168.uS.Kg&type=ws&host=BPBg.168168.uS.kg&path=/Htcu0qUo1EbybnFU/cHJveHlpcC5oay5meHhrLmRlZHluLmlv%3Fed%3D2560&fp=randomized&alpn=h2,http/1.1#AutoAiVPN299545
@@ -1903,7 +1908,8 @@ ss://7d96f544-c496-41cf-dd61-337f0aff062a@104.17.167.160:80?type=ws&host=kr1.175
 ss://498a8e0a-e40d-418b-8209-e6e437e97d83@104.16.85.118:80?path=/ws&security=none&encryption=none&host=prisonvpnc.n8xyd0tsxn-b25.workers.dev&type=ws#AutoAiVPN1107771
 vless://7d96f544-c496-41cf-dd61-337f0aff062a@104.17.167.160:80?type=ws&host=kr1.175852.xyz&path=/abcde#AutoAiVPN656368
 vless://3c04e891-dc32-40a3-bcd0-d5e8283a6a03@104.16.107.139:8880?path=%2Fpyip%3DProxyIP.KR.CMLiussss.net&security=&encryption=none&host=polished-firefly-3e2d.20-645.workers.dev&type=ws#AutoAiVPN167216
-vless://f66b45a5-43b8-4601-ae98-5960aa07ca97@185.146.173.68:80?security=none&type=ws&host=1.www.speedtest.net.zula.ir.zemestanil.ir&path=%2FPROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM%3Fed%3D2048#AutoAiVPN331573
+vless://ed99da8f-69ec-4b1a-a632-c8e70bb386b9@190.93.244.96:2083?security=tls&sni=Z1.Zemestanil.IR&type=ws&host=Z1.Zemestanil.IR&fp=chrome&alpn=h2,http/1.1#AutoAiVPN656353
+vless://be758107-304a-4d0a-bf79-e4a393de69d8@185.146.173.37:80?security=none&type=ws&host=12.v.v.v-_-_-v2ray-_-_-v.v.v.c.www.speedtest.net.ov.zula.ir.cloudflare.com.pinocchio1.ir.&path=/#AutoAiVPN656352
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.16.202.201:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656346
 ss://a13df940-020c-465f-bc89-ee5279b5cd6a@198.62.62.204:443?security=tls&sni=zdyd.kpcloud.eu.org&type=ws&path=/?proxyip#AutoAiVPN656341
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.113.219:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN599275
@@ -2096,10 +2102,6 @@ ss://fd5d3c04-9a43-7702-e70d-a3c53ff216f4@104.24.212.28:443?encryption=none&fp=c
 ss://9443badf-414f-4b12-b19a-7cc2c7431163@172.67.110.86:8443?encryption=none&fp=chrome&host=moz.ar-marz.fun&path=/man&security=tls&sni=moz.ar-marz.fun&type=ws#AutoAiVPN2760209
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.81.19:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656360
 ss://f66b45a5-43b8-4601-ae98-5960aa07ca97@185.146.173.68:80?security=none&type=ws&host=1.www.speedtest.net.zula.ir.zemestanil.ir&path=%2FPROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM-PROXY_MTM%3Fed%3D2048#AutoAiVPN331577
-vless://ed99da8f-69ec-4b1a-a632-c8e70bb386b9@190.93.244.96:2083?security=tls&sni=Z1.Zemestanil.IR&type=ws&host=Z1.Zemestanil.IR&fp=chrome&alpn=h2,http/1.1#AutoAiVPN656353
-vless://be758107-304a-4d0a-bf79-e4a393de69d8@185.146.173.37:80?security=none&type=ws&host=12.v.v.v-_-_-v2ray-_-_-v.v.v.c.www.speedtest.net.ov.zula.ir.cloudflare.com.pinocchio1.ir.&path=/#AutoAiVPN656352
-ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.113.219:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN599278
-vless://cfb6d9ad-7a14-4061-b159-8902fd73bb52@185.146.173.200:2095?security=none&type=ws&host=DigiV2ray---_-_---DIGIq.radioTehran.org.#AutoAiVPN656351
 vless://4201786b-d99b-4147-a5f0-20d47acddb81@185.255.115.118:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=4935e4t.de25.h1clayd.click&fp=chrome&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&sid=6976d670818644cc&type=tcp&headerType=none#AutoAiVPN6544896
 vless://50ed9601-ebd4-4ba7-a234-ffe642d351cd@95.85.250.72:443?security=reality&encryption=none&pbk=tqzNNOthkpzu0bg04SU07u4t0eO5XGNeXiTjifSeS2k&host=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=static.freepeople2025.cc&sid=71fcf6101e9803bc#AutoAiVPN2759059
 trojan://humanity@172.64.147.24:443?allowInsecure=1&host=www.gossipglove.com&path=%2Fassignment&sni=www.gossipglove.com&type=ws#AutoAiVPN897
@@ -2272,7 +2274,6 @@ ss://fd5d3c04-9a43-7702-e70d-a3c53ff216f4@104.25.96.84:443?encryption=none&fp=ch
 ss://774d0ea8-0e45-4078-ab22-14e4f5fff10f@172.67.137.74:2053?path=/eyJqdW5rIjoiaWtrbUhXQmMwN0xFOVUiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6MTE6NjQ6Ol0iXX0&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=broad-hill-c0ae.anz-rahii23.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=broad-HIlL-c0ae.anz-rAHII23.wORkers.dev#AutoAiVPN2760232
 ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.26.3.222:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656358
 vmess://eyJ2IjoiMiIsInBzIjoiQXV0b0FpVlBONTk5MjgxIiwiYWRkIjoiMTA0LjE5LjM4LjE4IiwicG9ydCI6IjIwNTIiLCJ0eXBlIjoibm9uZSIsImlkIjoiZDZiNmQ5ODItZDUyZi00NjVhLWI5ODgtODU2NzBiMjNmNjRhIiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6ImdpdGh1Yi5jb21cL0FsdmluOTk5OSIsImhvc3QiOiJjZG4zLmZyZWVncmFkZWx5Lnh5eiIsInRscyI6IiJ9
-trojan://humanity@104.16.174.121:443?host=www.ignitelimit.com&path=%2Fassignment&sni=www.ignitelimit.com&type=ws#AutoAiVPN905
 ss://61bd5829-a243-4548-97f0-a210c2069fec@179.254.109.69:443?security=reality&amp;encryption=none&amp;pbk=u9_Ta0DYmqruY94DwuZv4g_gnvY1xGMF1iT1SdV3cT8&amp;headerType=none&amp;fp=safari&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=m.swegg.daxaryx.fun&amp;sid=d3a09fd1#AutoAiVPN1107546
 vmess://eyJ2IjoiMiIsInBzIjoiQXV0b0FpVlBONTk5MjQ2IiwiYWRkIjoiMTcyLjY0LjkwLjk4IiwicG9ydCI6IjIwNTIiLCJ0eXBlIjoibm9uZSIsImlkIjoiOGIwM2M4NjQtMzFlMy00Y2ZiLTk0OWEtMmU3ZWIxM2Y2OThkIiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6IlwvdmlkZW9cL0dRMnFFNVVzOWciLCJob3N0IjoidHcxYlFpV1NFNHguZnpicWZyc2UueHl6IiwidGxzIjoiIn0=
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@1.55-p1.kdns.fr:443?encryption=none&security=tls&sni=1.55-p1.kdns.fr&fp=chrome&alpn=h2,http/1.1&insecure=0&allowInsecure=0&type=grpc&authority=&serviceName=h7T8PrjRuTRhenY9KLDNo&mode=gun#AutoAiVPN6544631
@@ -2784,6 +2785,7 @@ ss://1737df47-a4b2-4096-9fc3-1d869aa50c08@104.21.16.1:80?security=none&encryptio
 ss://fd5d3c04-9a43-7702-e70d-a3c53ff216f4@104.17.104.204:443?encryption=none&fp=chrome&host=ezpanslll.samankarami0686.workers.dev&path=/sync&security=tls&sni=ezpanslll.samankarami0686.workers.dev&type=ws#AutoAiVPN721020
 ss://9443badf-414f-4b12-b19a-7cc2c7431163@188.114.96.246:8443?encryption=none&fp=chrome&host=moz.ar-marz.fun&path=/man&security=tls&sni=moz.ar-marz.fun&type=ws#AutoAiVPN2760247
 ss://71b91642-93ed-4923-8cab-877e19bfc2d6@103.139.51.21:443?security=reality&encryption=none&pbk=H5CXI4RvEWW0TFPvFrnF1iX-05Y57ZYMMngjmkMfv24&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=auth.figmafound.org&sid=711ad7f475c35e5e#AutoAiVPN1107683
+vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.26.3.222:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656354
 ss://8b10a8a5-3761-4e56-ada9-f1b989c47fde@1.55-p1.kdns.fr:443?encryption=none&security=tls&sni=1.55-p1.kdns.fr&fp=chrome&alpn=h2,http/1.1&insecure=0&allowInsecure=0&type=grpc&authority=&serviceName=h7T8PrjRuTRhenY9KLDNo&mode=gun#AutoAiVPN6545624
 ss://8b10a8a5-3761-4e56-ada9-f1b989c47fde@a.55-p1.kdns.fr:443?encryption=none&security=tls&sni=a.55-p1.kdns.fr&fp=chrome&alpn=h2,http/1.1&insecure=0&allowInsecure=0&type=grpc&authority=&serviceName=h7T8PrjRuTRhenY9KLDNo&mode=gun#AutoAiVPN6545597
 ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.91.108:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN506425
@@ -3032,7 +3034,7 @@ trojan://MiTiVPN@199.232.78.101:443?path=%2F--TELEGRAM--TOOTFFARANGI&security=tl
 ss://f7dfc4cc-d3b1-4239-88d8-d982c241d05c@turk.bettercallakbar.ir:443?path=%2F&security=tls&encryption=none&host=turk.bettercallakbar.ir&fp=chrome&type=ws&sni=turk.bettercallakbar.ir#AutoAiVPN1107745
 ss://1737df47-a4b2-4096-9fc3-1d869aa50c08@104.21.48.1:8080?security=none&encryption=none&type=ws&host=cxrolvpn.freev2-edb.workers.dev&path=/S0dQP0TopmwsC1K3?ed=2560#AutoAiVPN2760306
 ss://1653818d-532e-46be-b825-384107fb7c3a@app.mediacorphub.org:443?security=tls&encryption=none&insecure=0&type=grpc&serviceName=stats.v2.StreamService&allowInsecure=0&sni=app.mediacorphub.org#AutoAiVPN2760102
-vmess://eyJ2IjoiMiIsInBzIjoiQXV0b0FpVlBONTk5Mjc2IiwiYWRkIjoiMTcyLjY3LjE3Mi4xMjUiLCJwb3J0IjoiODA4MCIsInR5cGUiOiJub25lIiwiaWQiOiJiNTUxYWEyMi0yMmFmLTExZWUtYjhkOC1mMjNjOTMyZWI2OGQiLCJhaWQiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiXC8iLCJob3N0Ijoib2lpY3R3Lnl5ZHNpaS5jb20iLCJ0bHMiOiIifQ==
+vless://cfb6d9ad-7a14-4061-b159-8902fd73bb52@185.146.173.200:2095?security=none&type=ws&host=DigiV2ray---_-_---DIGIq.radioTehran.org.#AutoAiVPN656351
 vmess://eyJ2IjoiMiIsInBzIjoiQXV0b0FpVlBONTk5MjU1IiwiYWRkIjoiMTQxLjEwMS4xMTUuMTkiLCJwb3J0IjoiODAiLCJ0eXBlIjoibm9uZSIsImlkIjoiMmFjNGUyNjktMTU3Ni00ZjQxLThjMGQtNjI0MmUzYzVmZDhjIiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ilwvdm1lc3MiLCJob3N0IjoiMTI3MC4wLjEuZGwzLlx1NzBjZlx1NTE0Ylx1NzIzZVx1NjJlZlx1NjU1MVx1ODA1Nlx1OGE5NVx1ODAwMVx1NGViYVx1OTZmYlx1NWY3MS55XHUwNDQwXHUwNDNhXHUwNDM1XHUwNDNiXHUwNDRjXHUwNDNmXHUwNDMwXHUwNDQxXHUwNDMwXHUwNDM1XHUwNDQyY1x1MDQzMFx1MDQzZFx1MDQ0Mlx1MDQ0My5cdTA0NDRcdTA0MzhcdTA0M2JcdTA0NGNcdTA0M2MudXJrZWwuXHU3MGNmXHU1MTRiXHU3MjNlXHU2NTUxXHU2M2Y0LndvbmthY2FwaXRhbm8uYnV6ei4iLCJ0bHMiOiIifQ==
 ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.21.238.249:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN599254
 ss://30e52776-55ac-3cb4-8d36-e2910f07e2c3@www.codex2api.com:443?security=tls&sni=1ef92476s124.kuback.top&type=xhttp&fp=chrome&alpn=h2%2Chttp%2F1.1&path=%2Fdef23855529bf8342afdfd4414b14616&host=1ef92476s124.kuback.top#AutoAiVPN2759499
@@ -3274,7 +3276,7 @@ ss://f27b6f65-6e59-4f89-b929-afa397ca587f@172.66.128.146:443?path=/019bcbad-3813
 ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.86.248:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656393
 trojan://humanity@104.18.152.208:443?host=www.ignitelimit.com&path=%2Fassignment&sni=www.ignitelimit.com&type=ws#AutoAiVPN909
 vless://fd5d3c04-9a43-7702-e70d-a3c53ff216f4@104.17.104.204:443?encryption=none&fp=chrome&host=ezpanslll.samankarami0686.workers.dev&path=/sync&security=tls&sni=ezpanslll.samankarami0686.workers.dev&type=ws#AutoAiVPN721019
-ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.121.232:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656349
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson12.schoolpizorbz.xyz:443?flow=xtls-rprx-vision&fp=ios&pbk=pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg&security=reality&sid=ae3cdc4eca7374a8&sni=lesson12.schoolpizorbz.xyz&type=tcp#AutoAiVPN6547049
 vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?security=tls&encryption=none&authority=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&insecure=0&fp=chrome&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&allowInsecure=0&sni=rankbackoff.cleanfoodshop.org#AutoAiVPN6545219
 ss://565e9888-fa9e-4c13-9fc4-cb6ae8893a9c@barn-jetty.koivupiirros.net:443?security=reality&encryption=none&pbk=HjstheApR8mjk3d1bseY4_B1mE1qjbgI8GbNj4sg6EE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=barn-jetty.koivupiirros.net&sid=baf60f71ee0350ef#AutoAiVPN6544381
 vless://e4769292-66a6-45f7-be3a-1ebbdb7f8448@31.184.244.163:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=ipevmneob325.dop16.com#AutoAiVPN2758957
@@ -3697,7 +3699,8 @@ ss://fd5d3c04-9a43-7702-e70d-a3c53ff216f4@104.18.212.0:443?encryption=none&fp=ch
 ss://429efff7-16bd-499e-85a5-a6f4b89c2773@172.67.139.85:443?security=tls&encryption=none&type=ws&host=cxrolvpn.vipserver2.workers.dev&path=/K2w7vCx3fNcdCrSc?ed=2560&sni=cxrolvpn.vipserver2.workers.dev&fp=chrome&alpn=http/1.1#AutoAiVPN1107823
 ss://2ab04aa0-5f28-432f-96c7-d168d09973d8@104.16.38.60:80?encryption=none&security=none&type=ws&host=hidden-river-df80-ppal03.bewome9099.workers.dev&path=/?ed=2560#AutoAiVPN1107788
 vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@104.17.134.117:2095?security=none&type=ws&path=%2F&host=cnmfangbinxing.cnmfangbinxing-q.workers.dev&packetEncoding=xudp#AutoAiVPN334436
-vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.26.3.222:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656354
+ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.16.207.212:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN599277
+vmess://eyJ2IjoiMiIsInBzIjoiQXV0b0FpVlBONTk5Mjc2IiwiYWRkIjoiMTcyLjY3LjE3Mi4xMjUiLCJwb3J0IjoiODA4MCIsInR5cGUiOiJub25lIiwiaWQiOiJiNTUxYWEyMi0yMmFmLTExZWUtYjhkOC1mMjNjOTMyZWI2OGQiLCJhaWQiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiXC8iLCJob3N0Ijoib2lpY3R3Lnl5ZHNpaS5jb20iLCJ0bHMiOiIifQ==
 ss://4201786b-d99b-4147-a5f0-20d47acddb81@8a2e72t.nl11.h1clayd.click:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA&sid=8d0d0679f42ffd98&sni=8a2e72t.nl11.h1clayd.click#AutoAiVPN2759568
 ss://c60cd62f-8dc5-415f-826b-abb7856027d1@91.107.247.173:443?mode=auto&path=/Meh?di&security=tls&encryption=mlkem768x25519plus.native.0rtt.0Vh97j6xS7KWSt0KJUlPGDqvOnB6YEWo0xWQ3HQgYm4&insecure=0&host=kala.fortresshost.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=kala.fortresshost.ir#AutoAiVPN1107341
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.110.60.9:19999#AutoAiVPN6308250
@@ -3921,6 +3924,7 @@ vless://578c17fe-435c-404c-b3eb-7a1e49f567a6@sabirex-production-7e9227d9.up.rail
 ss://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.109:443?path=%2Fws%2FDefault&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=srv-59626b-f0a855-production.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=srv-59626b-f0a855-production.up.railway.app#AutoAiVPN721025
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.109.106:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656359
 ss://95de071f-747c-dc07-36ac-5c0854a9e50e@172.67.148.26:80?security=none&type=ws&path=%2Fsync&host=restless-boat-ebf2.moha102030.workers.dev&packetEncoding=xudp#AutoAiVPN332236
+ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.121.232:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656349
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.121.232:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656345
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.43.157:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN506427
 vless://67cd3349-f789-4cbb-8b91-4b6b1654ce7c@151.101.36.227:443?alpn=h3&extra={"noGRPCHeader":true,"scMaxConcurrentPosts":100,"scMaxEachPostBytes":"500000","scMinPostsIntervalMs":"60","xPaddingBytes":"100-1000","xmux":{"cMaxReuseTimes":0,"hKeepAlivePeriod":0,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3000","maxConnections":16}}&host=oh1.global.ssl.fastly.net&mode=auto&path=/&security=tls&sni=accounts.fastly.com&type=xhttp&fp=chrome#AutoAiVPN2759313
@@ -4693,6 +4697,8 @@ ss://ad4aa165-c30d-48ec-9397-af1d1d3b1c4f@188.114.99.192:443?encryption=none&sec
 ss://bad0b0df-f838-48a7-a86b-7d5f8b075952@167.82.64.47:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&alpn=h2&fp=chrome&type=xhttp&sni=cdn.akamai.steamstatic.com&mode=packet-up&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&extra={"headers":{"User-Agent":"Mozilla/5.0+(iPhone;+CPU+iPhone+OS+16_1_1+like+Mac+OS+X)+AppleWebKit/605.1.15+(KHTML,+like+Gecko)+Version/16.1+Mobile/15E148+Safari/604.1"}}&insecure=0&host=cplusshape.global.ssl.fastly.net&allowInsecure=0#AutoAiVPN2760289
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTWEY0X1hiMk1qRzdvLUh0MUZwNlA1ZHVSOW1SUnBkcQ@SUQ.Deev-Guard.ir:35259#AutoAiVPN2760080
 ss://e2e0de8b-c926-4f64-8e81-99acc66ea0a0@static.205.189.233.167.clients.your-server.de:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.166.171.107.91.clients.your-server.de#AutoAiVPN2760004
+vmess://eyJ2IjoiMiIsInBzIjoiQXV0b0FpVlBONTk5MjgwIiwiYWRkIjoiMjMuMTYyLjE1Mi42IiwicG9ydCI6IjIyMzI0IiwidHlwZSI6Im5vbmUiLCJpZCI6IjA0NjIxYmFlLWFiMzYtMTFlYy1iOTA5LTAyNDJhYzEyMDAwMiIsImFpZCI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiXC8iLCJob3N0IjoiIiwidGxzIjoiIn0=
+ss://e4769292-66a6-45f7-be3a-1ebbdb7f8448@31.184.244.163:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=ipevmneob325.dop16.com#AutoAiVPN2759930
 vmess://eyJ2IjoiMiIsInBzIjoiQXV0b0FpVlBONTk5MjcwIiwiYWRkIjoiMTA0LjE5LjQ3LjIyNiIsInBvcnQiOiI4MDgwIiwidHlwZSI6Im5vbmUiLCJpZCI6ImI1NTFhYTIyLTIyYWYtMTFlZS1iOGQ4LWYyM2M5MzJlYjY4ZCIsImFpZCI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiJcLz9lZD0yMDQ4JlRlbGVncmFtXHVkODNjXHVkZGU4XHVkODNjXHVkZGYzIEBXYW5nQ2FpMiIsImhvc3QiOiJvaWljdHcueXlkc2lpLmNvbSIsInRscyI6IiJ9
 ss://99c5b713-dedf-4a10-8070-916ff3f49b0e@159.223.20.232:443?path=/fp=chrome&security=tls&encryption=none&host=fs.qicai99.com&type=ws&allowInsecure=0&sni=fs.qicai99.com#AutoAiVPN2759757
 ss://6488391e-9718-4fe8-b269-cb88da3c272a@88.216.63.99:443?security=reality&encryption=none&pbk=VdBTBVtZ2QY-tPpn11t7yEoM3KYGQ6jBAx_v7HH52yU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=e.mail.ru&sid=32401294c4d934d7#AutoAiVPN6546016
@@ -6526,6 +6532,7 @@ vless://4201786b-d99b-4147-a5f0-20d47acddb81@185.255.115.103:443?encryption=none
 trojan://4_VfP9fKaM-3LpSVvoZuc_WUzLoCdHaA@188.241.241.122:443?security=tls&sni=de2.dedushka.top&alpn=http/1.1&type=tcp&headerType=none#AutoAiVPN1108052
 vless://2afe043f-7ab2-465c-b3b1-f1060ff77a7f@web-production-416e4892.up.railway.app:443?path=/ws/2afe043f-7ab2-465c-b3b1-f1060ff77a7f&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=web-production-416e4892.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=web-production-416e4892.up.railway.app#AutoAiVPN2908358
 vless://e6f7b511-21d0-4b87-9ec2-b2e69fce585f@31.76.39.82:443?security=reality&encryption=none&pbk=H1JaOe98X40ZNMlcUXEDk8nH1OxSKjVPXN5dBWuARlw&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=tradingview.com&sid=53b022e5fb8912d5#AutoAiVPN725661
+ss://5254c281-3bc1-40ee-ba89-1aaf8c251402@138.124.39.251:443?security=reality&encryption=none&pbk=node0aB_7yyVADkeieiBBpxqIlxNLQcvgotRClh0QXQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl-modx-prime.storagedirectguide.com#AutoAiVPN1107602
 ss://12a399f2-4f3c-0001-a61e-979745f1277d@178.254.168.90:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&security=reality&sid=1c3e8241a8743df9&sni=brointelengence.com&type=tcp#AutoAiVPN6545757
 ss://4973a188-059d-4e01-9b75-49e37d8a193f@jinx-production-8594e80b.up.railway.app:443?path=%2Fws%2F8c7bb527-cae8-457f-a290-aeffa127cc55%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=jinx-production-8594e80b.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=jinx-production-8594e80b.up.railway.app#AutoAiVPN6545592
 ss://073d3af8-207c-4c11-b59e-cbd82b604c0f@lv-1.cutemedia.lol:57304?encryption=none&flow=xtls-rprx-vision&fp=&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&security=reality&sid=4c9499e6fc251e0c&sni=lv-1.cutemedia.lol&type=tcp#AutoAiVPN6544559
@@ -7405,8 +7412,6 @@ vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.18.72.48:80?security=none&type=
 vless://7b102311-43fd-4e8f-877e-8090623c101d@173.245.59.213:8443?encryption=none&fp=chrome&host=vp34.cc.cd&path=%2F&security=tls&sni=vp34.cc.cd&type=ws#AutoAiVPN356
 vless://13e6bdfd-d51b-4e57-a40e-b88784cba8bd@ec7a81g.de15.h1clayd.click:443?encryption=none&fp=&pbk=shUbIWcBJdXaDzO80KqTU9exgMarUCOiiZ56Dwl7XVU&security=reality&serviceName=43f41cd7fee0&sid=7a8e24da4eb2c1b5&sni=ec7a81g.de15.h1clayd.click&type=grpc#AutoAiVPN2908646
 ss://7327168e-4da6-4104-82ab-d52dd7128c47@104.17.161.24:2087?path=/?u=ommkkobot&security=tls&encryption=none&insecure=0&host=nova-mango-cloud-c883.nova-5dd64d.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=nova-mango-cloud-c883.nova-5dd64d.workers.dev#AutoAiVPN2760226
-ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.16.207.212:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN599277
-ss://e4769292-66a6-45f7-be3a-1ebbdb7f8448@31.184.244.163:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=ipevmneob325.dop16.com#AutoAiVPN2759930
 ss://549766c3-fa5f-471e-8031-ffc1f8d5064f@95.85.231.3:2087?path=/v2/sync/6e9367&security=reality&encryption=none&pbk=mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY&fp=chrome&type=xhttp&sni=summit.blog-forme.ru&sid=3258252d44113e23#AutoAiVPN2759704
 trojan://humanity@104.19.230.21:443?allowInsecure=1&fp=chrome&host=www.multiplydose.com&path=%2Fassignment&sni=www.multiplydose.com&type=ws#AutoAiVPN903
 vless://c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f@13.141.36.22:443?security=reality&sni=6ff5f9t.fi7.h1clayd.click&type=tcp&fp=firefox&pbk=22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ&sid=057e3af4c6596d4b#AutoAiVPN6370219
@@ -7924,7 +7929,7 @@ vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.17.245.15:80?security=none&type
 vless://cf39fab0-bb85-42cb-9945-2ad69d78e575@173.245.59.1:443?path=/GOrbEh&security=tls&encryption=none&insecure=0&host=rubifen.adaspoloandco.com&type=ws&allowInsecure=0&sni=rubifen.adaspoloandco.com#AutoAiVPN308315
 vless://1ca12389-0d86-4197-a79a-49d24539ce05@p1real3.greewebservices.ir:1250?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#AutoAiVPN2760615
 ss://f8d52ece-fad4-478d-875d-df6eed3befa7@154.86.119.121:443?security=reality&encryption=none&pbk=Kb8SsVPprs46BJSUNp5JvWLI-TFEiHmlBOXLQd37Glg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=sw.golangwikito.cfd&sid=a1037b25dcef6aa7#AutoAiVPN1107644
-ss://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.16.202.201:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN656350
+ss://55ad002b-6cdf-4d76-81bb-91f3f605afc5@83.147.232.69:10459?mode=gun&security=reality&encryption=none&pbk=DrVzuibwnFFd6HX9duNcyG65JPMCiUqoJFgxkktishg&fp=chrome&type=grpc&serviceName=openway_ndrl&sni=ya.ru&sid=af86f23452bf025a#AutoAiVPN1107606
 vless://435bda4c-fe5e-42c9-a3ad-15334943b38a@104.16.207.212:80?security=none&type=ws&host=us3.rtacg.com&path=/#AutoAiVPN599274
 ss://15c69d65-fcf9-456c-a778-85e674dd14e8@353e8a5e93f2e082.bluebleu.ir:25813?security=&encryption=mlkem768x25519plus.native.0rtt.quqRKjRXgqfh-H0JNK_tT8KYZKjHuJR2y35aoYbP30w&host=sheets.google.com&headerType=http&type=tcp#AutoAiVPN1107437
 vmess://eyJ2IjoiMiIsInBzIjoiQXV0b0FpVlBOMzI3MDExIiwiYWRkIjoiMTA0LjE2LjYwLjgiLCJwb3J0IjoiODA4MCIsInR5cGUiOiJub25lIiwiaWQiOiJmNTg0ZGUxNS0yMDM0LTQxNzAtYTcyMy1mNDhjMmJhZTVlMGYiLCJhaWQiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiXC9hZnJobXMxNnYuYmVzdHhyYXkuYnV6elwvbGlua3dzIiwiaG9zdCI6IjZjNDctYnV0dGVyZmx5LTZjNDcueWV4b2ppMzc0OS53b3JrZXJzLmRldiIsInRscyI6IiJ9
@@ -9550,7 +9555,6 @@ ss://67e85955-02b7-46f3-b3d6-ca34a4b0ccc1@hidden-rbpamewkcxqxrz3lct.hidden0612.i
 vless://99c5b713-dedf-4a10-8070-916ff3f49b0e@104.24.196.20:443?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=fs.qicai99.com&type=ws&allowInsecure=0&sni=fs.qicai99.com#AutoAiVPN3214330
 vless://67cd3349-f789-4cbb-8b91-4b6b1654ce7c@3.168.218.14:443?alpn=http/1.1&encryption=none&fp=chrome&host=dkfsoyk9ju2as.cloudfront.net&path=/&security=tls&sni=dkfsoyk9ju2as.cloudfront.net&type=ws#AutoAiVPN3213649
 ss://b127099a-d0ba-4dbe-8be1-e10f8c51a675@24.144.77.160:80?security=none&type=grpc#AutoAiVPN664702
-ss://55ad002b-6cdf-4d76-81bb-91f3f605afc5@83.147.232.69:10459?mode=gun&security=reality&encryption=none&pbk=DrVzuibwnFFd6HX9duNcyG65JPMCiUqoJFgxkktishg&fp=chrome&type=grpc&serviceName=openway_ndrl&sni=ya.ru&sid=af86f23452bf025a#AutoAiVPN1107606
 vless://073d3af8-207c-4c11-b59e-cbd82b604c0f@lv-1.cutemedia.lol:57304?encryption=none&flow=xtls-rprx-vision&fp=&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&security=reality&sid=4c9499e6fc251e0c&sni=lv-1.cutemedia.lol&type=tcp#AutoAiVPN6544363
 vless://90157e25-cee1-4217-921e-91f300bc1a24@89.105.218.148:443?security=reality&encryption=none&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=golos.mail.ru&sid=428ef87fd47a3a32#AutoAiVPN2758830
 ss://8216b67f-d464-43d9-a8d1-d2a9e0d95c63@193.148.253.188:443?encryption=none&fp=chrome&pbk=IE35f4CTpVGZp0m_ulemR13lp6K6-Qe2bAxkj7WFzDs&security=reality&serviceName=bfd166a20fa7&sid=15854ed0d1f67b5f&sni=faa1edg.de13.h1clayd.click&type=grpc#AutoAiVPN6192190
@@ -10338,6 +10342,7 @@ vless://1fd2e2d1-96f5-2056-19fd-b375b1a9d851@xray-b8ct4r2f-sahdon-hosaindoost.cl
 ss://3bb97d46-789b-4229-88f6-9beb222a4137@modx-au.bachidze.com:443?flow=xtls-rprx-vision&pbk=EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE&security=reality&sni=modx-au.bachidze.com&type=raw&fp=chrome#AutoAiVPN2157965
 ss://a30903dc-1bf0-4be5-8b1b-603a3a56211c@84.32.54.237:443?security=reality&amp;encryption=none&amp;pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&amp;headerType=none&amp;type=tcp&amp;sni=rly-gw-cfg.galioncc.com&amp;sid=868419504747f6de#AutoAiVPN4089483
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6emlYSERPRlhjNHFSam9q@20.107.184.151:443#AutoAiVPN1411218
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.143.66.146:19999#AutoAiVPN6547054
 vless://356ccb34-22cc-4446-a137-072bc60d65ca@bypass.fr-gt-01.com:8443?security=reality&encryption=none&pbk=1oUeBtHH4DskTM_jCh-6enWRkFMDX9l1OU5kWYl4kxA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.net&sid=f34818a561dfd1fe#AutoAiVPN2759212
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.185.158:443?security=tls&encryption=none&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&allowInsecure=0&sni=kuruish.org#AutoAiVPN4789376
 vless://955d8dc7-5e3b-40ac-b2bb-bd8aa20fc7e6@46.247.109.32:443?security=reality&encryption=none&pbk=K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ&headerType=none&fp=chrome&type=tcp&sni=graff.cosmograff.com#AutoAiVPN4087857
@@ -10752,6 +10757,7 @@ vless://81c4547b-e5d8-4af8-baf0-91c5c0c05a9b@tyo-a-02.auuas.com:1891?security=re
 vless://33d67a80-909e-4cec-aa8f-601f6019a8f0@23.27.199.148:24378?security=reality&encryption=none&pbk=neyQkmBRy_PQjVEN1c6a9UqGyTf-UePx1HNoRCmgFkw&headerType=none&fp=chrome&spx=%2F64d290e8e33721f&type=tcp&sni=shield.nvidia.hk&sid=31a5fe51#AutoAiVPN5137412
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&sni=connectwithemployerstohireyouridealteam.com#AutoAiVPN2310653
 ss://d9274255-edf4-4944-bc62-6ef35cd2de40@194.87.109.106:443?encryption=none&security=tls&sni=currant.asynchronous.site&fp=chrome&alpn=h2,http/1.1&type=tcp&headerType=none#AutoAiVPN3389389
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#AutoAiVPN6547057
 vless://f67b1159-a61f-4ae4-9844-0701b716a290@djj.zjlo.top:23169?encryption=none&security=tls&flow=xtls-rprx-vision&type=tcp&sni=djj.zjlo.top&fp=chrome#AutoAiVPN4263310
 ss://89b3cbba-e6ac-485a-9481-976a0415eab9@150.230.107.234:53780?security=tls&sni=vx.ylks.xyz&type=ws&path=%2F#AutoAiVPN371848
 ss://3ad1d277-5715-4ca1-84db-5baea72f822d@jp-ak.astralweb.tech:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Z2c9dK70_0OWBEZGgeaXJyt9dup9h2-hZlCCvIGLg1Q&sid=496ee75c2f91f51d&sni=jp-ak.astralweb.tech#AutoAiVPN306056
