@@ -801,6 +801,7 @@ vless://a13df940-020c-465f-bc89-ee5279b5cd6a@154.92.9.30:2083?security=tls&sni=h
 vless://8cef7621-c6f0-486e-b51d-59c30c5b0b25@95.128.71.79:10444?sni=ads.x5.ru&flow=xtls-rprx-vision&fp=safari&security=tls#AutoAiVPN2760584
 vless://a13df940-020c-465f-bc89-ee5279b5cd6a@217.163.76.73:443?security=tls&sni=jpd.ylks01.eu.org&type=ws&path=%2Fblue#AutoAiVPN656344
 ss://a13df940-020c-465f-bc89-ee5279b5cd6a@198.62.62.204:443?security=tls&sni=zdyd.kpcloud.eu.org&type=ws&path=/?proxyip#AutoAiVPN656341
+vless://c7609676-36b4-4cfa-802a-38bb491b4103@subgift5.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.msomSxZt7RPTqn2yr5wOCc4S8M18e1lvtoJyz23ZRWU&flow=xtls-rprx-vision&security=tls&sni=subgift5.gcorecdn.com&type=ws&host=subgift5.gcorecdn.com&path=/t.me-SubGift#AutoAiVPN6544354
 vless://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@83.141.70.167:443?security=reality&encryption=none&pbk=rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ch.primarymaster.online&sid=8b8dd8a1c0c468d3#AutoAiVPN6337742
 vless://0770c31f-bbf2-4c71-be1b-3ee6625ebba1@104.24.197.20:443?security=tls&sni=api4.htve.ir&type=ws&host=api4.htve.ir&path=%2F%3Fed%3D4096&fp=chrome&alpn=h2,http/1.1#AutoAiVPN501323
 ss://fd84ac44-6eff-40a3-8bb4-80ff321b87e7@104.21.29.163:8880?type=ws&host=cc.nimafraz.ir.&path=%2FAvneWork%3Fed%3D2560#AutoAiVPN299540
@@ -9451,6 +9452,7 @@ vless://67cd3349-f789-4cbb-8b91-4b6b1654ce7c@3.168.218.14:443?alpn=http/1.1&encr
 ss://b127099a-d0ba-4dbe-8be1-e10f8c51a675@24.144.77.160:80?security=none&type=grpc#AutoAiVPN664702
 ss://55ad002b-6cdf-4d76-81bb-91f3f605afc5@83.147.232.69:10459?mode=gun&security=reality&encryption=none&pbk=DrVzuibwnFFd6HX9duNcyG65JPMCiUqoJFgxkktishg&fp=chrome&type=grpc&serviceName=openway_ndrl&sni=ya.ru&sid=af86f23452bf025a#AutoAiVPN1107606
 ss://6da2c981-8c77-4340-bda3-93399b7aea26@clips.blog-forme.ru:2083?mode=auto&path=/v2/sync/af2c0c&security=reality&encryption=none&pbk=nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4&fp=chrome&type=xhttp&sni=clips.blog-forme.ru&sid=fb3a5f2d4ca346ed#AutoAiVPN1107585
+vless://073d3af8-207c-4c11-b59e-cbd82b604c0f@lv-1.cutemedia.lol:57304?encryption=none&flow=xtls-rprx-vision&fp=&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&security=reality&sid=4c9499e6fc251e0c&sni=lv-1.cutemedia.lol&type=tcp#AutoAiVPN6544363
 vless://90157e25-cee1-4217-921e-91f300bc1a24@89.105.218.148:443?security=reality&encryption=none&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=golos.mail.ru&sid=428ef87fd47a3a32#AutoAiVPN2758830
 ss://8216b67f-d464-43d9-a8d1-d2a9e0d95c63@193.148.253.188:443?encryption=none&fp=chrome&pbk=IE35f4CTpVGZp0m_ulemR13lp6K6-Qe2bAxkj7WFzDs&security=reality&serviceName=bfd166a20fa7&sid=15854ed0d1f67b5f&sni=faa1edg.de13.h1clayd.click&type=grpc#AutoAiVPN6192190
 vless://747db87a-0cf6-4ea7-ae6b-3293afe2cef6@196.245.52.188:443?security=reality&encryption=none&pbk=UTK3fM9wiII4uIcBYUYJwppN1HezxBPhxPfIxDHZqj4&headerType=none&fp=chrome&type=tcp&sni=62981et.us11.h1clayd.click&sid=ce43937e79bc30f0#AutoAiVPN2613207
